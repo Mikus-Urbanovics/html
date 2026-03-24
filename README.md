@@ -1,1 +1,0 @@
-# Portfolio-Mikus-Urbanovics
