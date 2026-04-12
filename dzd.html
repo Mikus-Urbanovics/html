@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>`Gaidot dzimšanas dienu</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <link rel="stylesheet" href="css/Stils.css">
+    </head>
+      
+    <body>
+     
+<div class="topnav">
+    <a href="index.html">Home</a>
+    <a href="otrais.html">Individuālā tēma</a>
+    <a href="dzd.html">Dzimšanas dienas</a>
+    <a href="mervienibas.html">Mērvienības</a>
+    <a href="skola.html">Pārbaudes darbs</a>
+   
+</div>
+<div class="container">
+    
+        <h1>Gaidot dzimšanas dienu. </h1>
+        
+
+
+<hr>
+
+
+<form>
+
+  
+    <p>Ievadi pilnu datumu, kad Tev būs tuvākā dzimšanas diena</p>
+
+  
+    gads: <input type="text" name="gads"><br><br>
+
+
+    mēnesis: <input type="text" name="menesis"><br><br>
+
+
+    diena: <input type="text" name="datums"><br><br>
+
+    
+    <input type="button" name="poga" value="Aprēķināt dienu skaitu līdz dzimšanas dienai" onclick="dienas();"><br><br>
+
+  
+    Līdz svētkiem atlikušas 
+
+    
+    <input type="text" name="dienas">
+
+  
+    dienas : ))
+
+</form>
+
+
+<script>
+function dienas() {
+    let gads = document.getElementsByName("gads")[0].value;
+    let menesis = document.getElementsByName("menesis")[0].value;
+    let datums = document.getElementsByName("datums")[0].value;
+
+    let sodien = new Date();
+    let dzimsanasDatums = new Date(gads, menesis - 1, datums);
+
+    // Ja dzimšanas diena jau pagājusi šogad, ņem nākamo gadu
+    if (dzimsanasDatums < sodien) {
+        dzimsanasDatums.setFullYear(sodien.getFullYear() + 1);
+    }
+
+    let starpiba = dzimsanasDatums - sodien;
+    let dienas = Math.ceil(starpiba / (1000 * 60 * 60 * 24));
+
+    document.getElementsByName("dienas")[0].value = dienas;
+}
+
+</script>
+    </body>
+</html>

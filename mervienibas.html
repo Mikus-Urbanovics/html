@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Informācijas daudzuma mērvienības</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/Stils.css">
+        
+         <style>
+        body {
+            background-image: url("atteli/cipari.jpg");
+            background-size: cover;
+        }
+
+        form {
+            font-size: 20px;
+            background-color: rgb(220, 220, 0);
+            padding: 20px;
+            width: 400px;
+        }
+
+        input {
+            margin: 5px;
+        }
+
+        button {
+            margin: 5px;
+        }
+    </style>
+     <script>
+        function ievietotVertibas() {
+            document.getElementById("bits").value = 1;
+            document.getElementById("baits").value = 8;
+            document.getElementById("kilobaits").value = 1024;
+        }
+    </script>
+    
+
+            </head>
+    <body>
+        <div class="topnav">
+   <a href="index.html">Home</a>
+    <a href="otrais.html">Individuālā tēma</a>
+    <a href="dzd.html">Dzimšanas dienas</a>
+    <a href="mervienibas.html">Mērvienības</a>
+    <a href="skola.html">Pārbaudes darbs</a>
+    </div>
+        <div class="container">
+            </div>
+    <h1>Informācijas daudzuma mērvienības</h1>
+
+<form>
+    <p>
+        1 baits = 
+        <input type="text" id="bits"> biti
+    </p>
+
+    <p>
+        1 kilobaits = 
+        <input type="text" id="baits"> baiti
+    </p>
+
+    <p>
+        1 megabaits = 
+        <input type="text" id="kilobaits"> kilobaiti
+    </p>
+
+    <button type="button" onclick="ievietotVertibas()">Aizpildīt</button>
+    <button type="reset">Notīrīt</button>
+</form>
+
+    
+    
+
+    </body>
+</html>
